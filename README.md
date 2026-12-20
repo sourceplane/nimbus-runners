@@ -1,5 +1,11 @@
 # nimbus-runners
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build nimbus-runners on Orunbase →](https://orunbase.com/baselines/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Your own GitHub Actions runners, in your own AWS account, on spot instances: one fresh VM per job, gone when the job ends.
 
 This is an [Orun](https://orunbase.com) baseline built on [github-aws-runners/terraform-aws-github-runner](https://github.com/github-aws-runners/terraform-aws-github-runner). It is the self-hosted option, and it stands alone: GitHub tells the fleet a job is queued, the fleet boots a runner, the job runs. Nothing else is in that path. No Orunbase service, no shared pool, no credential that leaves your account.
